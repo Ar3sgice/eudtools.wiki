@@ -1,4 +1,4 @@
-To edit the AI file with EUD Editor 3, the easiest way is to make use of the DataDumper plugin.
+To edit the AI file with EUD Editor 3, you need to make use of the DataDumper plugin.
 
 Steps:
 1. Edit the AI file using SCAIEdit 3 or a similar software
