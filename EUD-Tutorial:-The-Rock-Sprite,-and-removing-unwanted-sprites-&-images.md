@@ -62,7 +62,7 @@ Engines_GlowHeaderInit:
     wait            1
     goto            Engines_GlowHeaderInit
 ```
-The "sprol 0 0 132" command places the rock sprite above the current sprite.
+The "sprol 0 0 132" command places the rock sprite 132 pixels above the current sprite.
 
 Prior to Remastered, it crashes Starcraft for most cases since they play engset but are not engines. In Remastered this only cause the graphics to be removed, plus creating the Rock Sprite.
 
