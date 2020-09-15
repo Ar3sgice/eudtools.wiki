@@ -13,3 +13,4 @@ Protips:
 1. To test out the effect, the easiest way is to edit the DwHe script in aiscript.bin (no, it's not in bwscript) and change disruption_web to recall_location
 2. Then give a computer corsairs and arbiters with full energy, you should see them casting recall instead of disruption web
 3. If you're editing bwscript instead of aiscript, replace 0x68C104 in the plugin to 0x68C108 (I haven't tested but it should work)
+4. If it gives an error for not being able to find the script file, try to add or remove one ..\ in the path and it might magically work out
