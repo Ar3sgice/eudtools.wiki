@@ -18,6 +18,12 @@ For example, this trigger will set Command Center (106), Barracks (111), Factory
 
 ![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/FillTheseFields2.jpg)
 
+Protip: If you are using a spreadsheet to design the map, you can generate these lists using TEXTJOIN.
+
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/Spreadsheet_Textjoin.jpg)
+
+### Setting Text
+
 Fill in text with ""s to edit text. The text will be automatically converted to UTF-8 encoding.
 
 For example, these triggers will detect if the current room name is "Sunken D #x2".
