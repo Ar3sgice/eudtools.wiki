@@ -19,13 +19,11 @@ Mineral Fields and Vespene Geyser are also special that they always become playe
 
 ### Creating buildings off terrain boundaries
 
-Set its "Building Dimensions" to 5x5. For example, for Photon Cannon:
+Set its "Building Dimensions" to 31x31. For example, for Photon Cannon:
 
 ```
-MemoryAddr(6695656, Set To, 327685);
+MemoryAddr(6695656, Set To, 2031647);
 Create Unit("Player 1", "Protoss Photon Cannon", 1, "Anywhere");
 ```
 
 This will create the Photon Cannon even if the terrain is unplaceable for buildings or if some units occupy the place.
-
-However, the location it actually gets created will drift for 1 grid to the top-left from its original location.
