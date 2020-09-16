@@ -6,7 +6,7 @@ Steps:
 3. Put the .bin file (aiscript or bwscript) inside the folder
 4. Open EUD Editor 3's Plugins tab and add a block under DataDumper (right-click then click "New Plugin")
 5. Write this inside the block
-![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/editing_AI.jpg)
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/editing_AI.jpg)
 6. Compile the map
 
 Protips:
