@@ -14,7 +14,7 @@ The text area to the right is a reference box for various object IDs. Or otherwi
 
 Fill in comma-separated number arrays to generate many triggers at once.
 
-For example, this trigger will set Command Centers (106), Barracks (111), Factory (113) and Starport (114) unit dimensions to 11x11.
+For example, this trigger will set Command Center (106), Barracks (111), Factory (113) and Starport (114) unit dimensions to 11x11 (5 to each direction).
 
 ![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/FillTheseFields2.jpg)
 
