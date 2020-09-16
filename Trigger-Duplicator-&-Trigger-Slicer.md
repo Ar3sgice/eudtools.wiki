@@ -4,7 +4,7 @@ This tool duplicates the triggers while changing some variables in it.
 
 Can be found in General tab > Trigger Duplicator.
 
-Fill in Count, Trigger and Arrays then click Parse, and it will write duplicated triggers to the output area.
+Just remember to set the Count. If Count is 0 it will not output anything.
 
 For example, the input
 ```
@@ -72,7 +72,3 @@ Use negative like `[5;-1]` for decremental variables.
 It slices a long list of trigger actions into blocks of 64, keeping the comment and Preserve Trigger.
 
 Can be found in General tab > Trigger Slicer.
-
-Write players, conditions and action like in SCMDraft TrigEdit, and click Parse.
-
-Sliced triggers will be written to the output area.
