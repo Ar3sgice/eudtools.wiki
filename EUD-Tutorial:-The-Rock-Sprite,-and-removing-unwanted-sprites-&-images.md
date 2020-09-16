@@ -20,7 +20,7 @@ For sprites (sprol & sprul), you can change their Image Index to 589 after doing
 
 For images (imgol * imgul), you can change their iscript index to 386 (AcidSpores_6_9_Overlay).
 
-The script plays frames 204 to 255 (obviously, no other image has that kind of frame count) and essentially removes the graphic. The only drawback is that it loops back, but if we use it on image overlays, they will be removed as soon as the main graphic gets removed as well.
+The script plays frames 204 to 255 (obviously, no other image has that kind of frame count) and essentially removes the graphic. The only drawback is that it loops back, but if we use it on image overlays, they will be removed when the main image is removed.
 
 ## Why the Rock Sprite happens
 
