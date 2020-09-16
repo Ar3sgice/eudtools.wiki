@@ -23,7 +23,7 @@ After each trigger cycle, this value always gets set back to 30.
 
 However, the way normal Hyper Trigger works is slightly different. There are also a series of 8 timers called Trigger Wait Timers.
 
-They behave just like the Trigger Execution Timer, and when any of them reach 0, all triggers will also execute (and triggers awaiting the timer will be activated).
+They behave just like the Trigger Execution Timer. When any of them reach 0, all triggers will also execute (and triggers awaiting the timer will be activated).
 
 Normal Hyper Triggers use Wait(0) to set one of these timers to 1 (not 0 because 1 is the minimum value). This makes all triggers execute every 2 frames.
 
