@@ -27,3 +27,16 @@ Create Unit("Player 1", "Protoss Photon Cannon", 1, "Anywhere");
 ```
 
 This will create the Photon Cannon even if the terrain is unplaceable for buildings or if some units occupy the place.
+
+### Creating units with a different color
+
+Create the unit for another player with the color, then edit its CUnit Player ID back to the correct player.
+
+```
+Create Unit("Player 3", "Protoss Probe", 1, "create");
+Masked MemoryAddr(0x00622d94, Set To, 0, 0x000000ff); // Predicted CUnit offset = 0x622D48 #1634
+```
+
+This will create a teal (player 3 color) probe for player 1.
+
+This is written in Pure EUD for simplicity. To predict the CUnit address for next created unit, you should use a variable with SetNextUnitPtr in EUD Editor 3.
