@@ -1,1 +1,22 @@
 Welcome to the eudtools wiki!
+
+
+## Using EUDTools
+
+[Basic Usage](https://github.com/Ar3sgice/eudtools/wiki/Basic-Usage)
+
+[Trigger Duplicator & Trigger Slicer](https://github.com/Ar3sgice/eudtools/wiki/Trigger-Duplicator-&-Trigger-Slicer)
+
+[EUD Editor vs Pure EUD triggers](https://github.com/Ar3sgice/eudtools/wiki/EUD-Editor-vs-Pure-EUD)
+
+## EUD Tutorials
+
+[Creating uncreatable units](https://github.com/Ar3sgice/eudtools/wiki/EUD-Tutorial:-Creating-uncreatable-units)
+
+[Extended Animations](https://github.com/Ar3sgice/eudtools/wiki/EUD-Tutorial:-Extended-Animations)
+
+[How to edit AI Scripts with EUD Editor 3](https://github.com/Ar3sgice/eudtools/wiki/EUD-Tutorial:-How-to-edit-AI-Scripts-with-EUD-Editor-3)
+
+[Hyper and Antihyper Triggers](https://github.com/Ar3sgice/eudtools/wiki/EUD-Tutorial:-Hyper-and-Antihyper-Triggers)
+
+[The Rock Sprite, and removing unwanted sprites & images](https://github.com/Ar3sgice/eudtools/wiki/EUD-Tutorial:-The-Rock-Sprite,-and-removing-unwanted-sprites-&-images)
