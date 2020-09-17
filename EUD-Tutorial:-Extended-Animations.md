@@ -14,7 +14,9 @@ When the value is above the regular limit, its iscript will overflow the regular
 
 Check here for decompiled code for those extended animations: [https://ar3sgice.github.io/eudtools/Include/IceDC.html](https://ar3sgice.github.io/eudtools/Include/IceDC.html)
 
-_Protip: you can press up and down arrows in the input field to comfortably go through codes._
+![](https://github.com/Ar3sgice/eudtools/blob/master/Include/Wiki/defi61.jpg?raw=true)
+
+Protip: you can press up and down arrows in the input field to comfortably go through codes.
 
 ### But if the animation has no castspell command the unit won't cast the spell! What's the point of doing this!?
 
