@@ -11,6 +11,8 @@ Welcome to the eudtools wiki!
 
 ## EUD Tutorials
 
+[How to actually use EUD Editor 3's Trigger Editor](https://github.com/Ar3sgice/eudtools/wiki/EUD-Tutorial:-How-to-actually-use-EUD-Editor-3's-Trigger-Editor)
+
 [Creating uncreatable units](https://github.com/Ar3sgice/eudtools/wiki/EUD-Tutorial:-Creating-uncreatable-units)
 
 [Extended Animations](https://github.com/Ar3sgice/eudtools/wiki/EUD-Tutorial:-Extended-Animations)
