@@ -91,11 +91,11 @@ When choosing parameters, there are five options at bottom-left. These options a
 - Arithmetic;
 - Raw Code.
 
-The actual parameter field is at top-right. "Number" is the data type which usually don't need to be changed.
+The actual parameter field is at top-right. "Number" is the data type which usually doesn't need to be changed.
 
 ![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te9.jpg)
 
-There are also options under Variable and Inline Expression tabs but they are basically filters. Pretty simple to understand.
+There are also options under Variable and Inline Expression tabs but they are basically filters. Pretty easy to understand.
 
 ### GUI and CUI
 
