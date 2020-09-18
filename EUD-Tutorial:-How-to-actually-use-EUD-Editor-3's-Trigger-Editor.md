@@ -24,11 +24,11 @@ This is for version 0.11.0. It's probably a bad idea to translate when it's unfi
 
 ### How to actually use the Trigger Editor
 
-First, right click on the file list (don't click on settings) and choose Add -> [GUI] epsScript File.
+First, right click on the file list (don't click on settings) and choose Add -> [GUI] epScript File.
 
 ![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te1.jpg)
 
-Go to Settings and set Settings Main File to the freshly added epsScript file.
+Go to Settings and set Settings Main File to the freshly added epScript file.
 
 ![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te2.jpg)
 
