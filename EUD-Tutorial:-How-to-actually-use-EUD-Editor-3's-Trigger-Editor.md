@@ -26,15 +26,15 @@ This is for version 0.11.0. It's probably a bad idea to translate when it's unfi
 
 First, right click on the file list (don't click on settings) and choose Add -> [GUI] epsScript File.
 
-ADDPICHERE
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te1.jpg)
 
 Go to Settings and set Settings Main File to the freshly added epsScript file.
 
-ADDPICHERE
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te2.jpg)
 
 Disable ChatEvent and MSQC. They are probably going to fix it later, but in version 0.11.0 they are bugged and will crash the compilation process.
 
-ADDPICHERE
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te3.jpg)
 
 Go to the Func tab. The three options are
 
@@ -49,25 +49,27 @@ Choose option 1, and it will pop up a prompt with 4 choices. The bottom field se
 - afterTriggerExec: It runs once every time after all of the SCMD triggers are executed.
 - constructor: It's a function you need to call it yourself.
 
-ADDPICHERE
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te4.jpg)
 
 Now this is another confusing part: it's separated into two parts, and you can add actions to the second part.
 
 However, you cannot add conditions to the first part.
 
-ADDPICHERE
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te5.jpg)
 
-Actually the first part is function parameters. You need to use the "If" in Ctrl tab to have conditions.
+Actually the first part is function parameters (doesn't work unless it's a constructor). You need to use the "If" in Ctrl tab to write conditions.
 
 Note that these triggers default to Preserve Trigger. You don't need to add them here.
 
-ADDPICHERE
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te6.jpg)
+
+### Variables and Parameters
 
 To define variables you need to go to the Object tab. The first one is defineObject, while the second is defineVariable.
 
 Usually you'd want to define variable outside all functions to make them global. If you define them inside a function they'll become local variables.
 
-ADDPICHERE
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te7.jpg)
 
 The four choices are
 
@@ -76,4 +78,28 @@ The four choices are
 - Constant;
 - Object.
 
-ADDPICHERE
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te8.jpg)
+
+When choosing parameters, there are five options at bottom-left. These options are
+
+- Constant;
+- Variable;
+- Inline Expression;
+- Arithmetic;
+- Raw Code.
+
+The actual parameter field is at top-right. "Number" is the data type which usually don't need to be changed.
+
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te9.jpg)
+
+There are also options under Variable and Inline Expression tabs but they are basically filters. Pretty simple to understand.
+
+### GUI and CUI
+
+You can switch the epScript file to CUI mode to make it look more like real code.
+
+There is an option to switch back, but I think it's broken at the moment.
+
+A better approach might be to use different files in different modes: GUI for basic logic, CUI for complex functions.
+
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te10.jpg)
