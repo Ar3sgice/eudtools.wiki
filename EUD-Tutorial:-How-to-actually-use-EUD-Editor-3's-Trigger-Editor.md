@@ -65,9 +65,12 @@ Note that these triggers default to Preserve Trigger. You don't need to add them
 
 ### Variables and Parameters
 
-To define variables you need to go to the Object tab. The first one is defineObject, while the second is defineVariable.
+To define variables you need to go to the Object tab. The options are:
 
-Usually you'd want to define variable outside all functions to make them global. If you define them inside a function they'll become local variables.
+- Define object;
+- Define variable.
+
+Usually you'd want to define variable outside all functions to make them global. If you define them inside a function, they'll become local variables.
 
 ![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/te7.jpg)
 
