@@ -6,7 +6,15 @@ More importantly, its only trigger handles are onPluginStart (game start), befor
 
 While it is possible to just write every trigger in EUD Editor, because of the first argument, this becomes very cumbersome. Therefore, the best practice is to use EUD Editor for static EUDs (the data editor) and complex operations (which usually converts to thousands of triggers), and use pure EUDs inside SCMD Triggers.
 
-### But no one even plays Starcraft anymore. Why do you bother to create another EUD Tool?
+### Is it a good idea to use Pure EUD together with EUD Editor?
+
+For most of the cases, Pure EUD and EUD Editor 3 are very compatible.
+
+For Dat edits, pure EUDs will take priority over EUD editor 3. For triggers it depends on whether EUD Editor triggers run before or after trigger cycle.
+
+The only thing I've found incompatible is dat requirements. You should use only EUD Editor 3's requirements in that case.
+
+### But no one even plays Starcraft anymore. Why did you bother creating another EUD Tool?
 
 In fact, that is the exact reason I do. If it was a game with 500K daily onlines, a lotta better programmers would have created much better stuff than this crap.
 
