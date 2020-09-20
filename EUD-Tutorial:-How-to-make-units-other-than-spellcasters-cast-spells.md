@@ -16,6 +16,7 @@ Some of the spells don't require this animation, and can be added to all units w
 - Spider Mines
 - Scanner Sweep
 - Defensive Matrix (it uses its own animation)
+- Recall
 - I think there is more but haven't tested all
 
 ### Iscript Index
