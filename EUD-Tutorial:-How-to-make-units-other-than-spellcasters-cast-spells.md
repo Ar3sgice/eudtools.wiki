@@ -69,10 +69,6 @@ Usable iscript IDs:
 - Ghost: Can attack all. Only for units with high frame counts (Zerg usually has more than Protoss)
 - Dark Archon: Can attack all. Adds archon swirl and being, which can be removed via Drawing Function, or sometimes that's what we want.
 
-### Using another unit
-
-[TO BE ADDED]
-
 ### Using the Attack Animation with CUnit/Orders
 
 [TO BE ADDED]
