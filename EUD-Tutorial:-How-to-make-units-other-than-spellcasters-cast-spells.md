@@ -60,11 +60,14 @@ Lastly, you will usually want your spellcaster to attack. Medic and Science Vess
 
 The other units left are pretty useful. No one of them is perfect for this use, each one has its merits and demerits.
 
+Usable iscript IDs:
+
 - High/Dark Templar: Can only attack ground. I think Dark Templar has castspell because of Dark Archon Merge.
 - Queen: Can attack all. Has an animated idle state/walking script which looks nice on some units.
-- Battlecruiser: Can attack all. Has a charging process when casting any spell; sometimes that's exactly what we want.
 - Arbiter/Corsair: Can attack all. Low frame count works for almost every unit; has engine overlays which can be removed via Drawing Function.
+- Battlecruiser: Can attack all. Has a charging process when casting any spell; sometimes that's exactly what we want.
 - Ghost: Can attack all. Only for units with high frame counts (Zerg usually has more than Protoss)
+- Dark Archon: Can attack all. Adds archon swirl and being, which can be removed via Drawing Function, or sometimes that's what we want.
 
 ### Using another unit
 
