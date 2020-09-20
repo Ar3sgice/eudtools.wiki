@@ -21,7 +21,7 @@ Some of the spells don't require this animation, and can be added to all units w
 
 ### Iscript Index
 
-Since the problem is having no animation, we can change unit graphics to spellcasters having the animations... but that's certainly the solution we want.
+Since the problem is having no animation, we can change unit graphics to spellcasters having the animations... but that's certainly not the solution we want.
 
 We want them to keep their original unit models, while somehow getting an animation they don't have.
 
