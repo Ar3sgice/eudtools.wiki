@@ -15,6 +15,10 @@ Welcome to the eudtools wiki!
 
 [Creating uncreatable units](https://github.com/Ar3sgice/eudtools/wiki/EUD-Tutorial:-Creating-uncreatable-units)
 
+[How to make units other than spellcasters cast spells](https://github.com/Ar3sgice/eudtools/wiki/EUD-Tutorial:-How-to-make-units-other-than-spellcasters-cast-spells)
+
+[Creating Triggered Spells](https://github.com/Ar3sgice/eudtools/wiki/EUD-Tutorial:-Creating-Triggered-Spells)
+
 [Extended Animations](https://github.com/Ar3sgice/eudtools/wiki/EUD-Tutorial:-Extended-Animations)
 
 [How to edit AI Scripts with EUD Editor 3](https://github.com/Ar3sgice/eudtools/wiki/EUD-Tutorial:-How-to-edit-AI-Scripts-with-EUD-Editor-3)
