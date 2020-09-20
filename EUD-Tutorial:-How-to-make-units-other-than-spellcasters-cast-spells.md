@@ -31,7 +31,40 @@ Changing the Iscript Index in images.dat can help with this. It makes the unit (
 
 ### Picking Iscripts
 
-[TO BE ADDED]
+Iscript indices that have an castspell animation include:
+
+- Defiler #9
+- Infested Kerrigan #20
+- Queen #27
+- Ghost #70
+- Sarah Kerrigan #77
+- Spider Mines #87
+- Science Vessel #88
+- Nuclear Missile #131
+- Arbiter #146
+- Dark Templar Hero #152
+- High Templar #158
+- Yamato Overlay #314 (Image overlay called by Battlecruiser #66)
+- Medic #360
+- Dark Archon #365
+- Corsair #369
+- Dark Templar Unit #372
+
+Some of these are not suitable for iscript swapping. Defiler crashes the game when used on other units (needs .Lo* file?), Spider Mines and Nuclear Missile are obviously not good picks, and 
+
+Ghost, Kerrigan and Infested Kerrigan have animations that play very late frames (up to frameset 13-15). This usually results in images being perodically removed when walking, which isn't a very nice thing to happen on your spellcaster. Ghost script works for some units though, for example Hydralisk and Scantid (the Desert critter).
+
+Dark Archon and Science Vessel will add extra images (archon beings/swirls, science vessel turret) to your unit. This can be worked around by making the extra images invisible using drawing functions, but in that case the original unit will be affected.
+
+Lastly, you will usually want your spellcaster to attack. Medic and Science Vessel cannot attack.
+
+The other units left are pretty useful. No one of them is perfect for this use, each one has its merits and demerits.
+
+- High/Dark Templar: Can only attack ground. I think Dark Templar has castspell because of Dark Archon Merge.
+- Queen: Can attack all. Has an animated idle state/walking script which looks nice on some units.
+- Battlecruiser: Can attack all. Has a charging process when casting any spell; sometimes that's exactly what we want.
+- Arbiter/Corsair: Can attack all. Low frame count works for almost every unit; has engine overlays which can be removed via Drawing Function.
+- Ghost: Can attack all. Only for units with high frame counts (Zerg usually has more than Protoss)
 
 ### Using another unit
 
