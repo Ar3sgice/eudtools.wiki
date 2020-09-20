@@ -50,7 +50,7 @@ Iscript indices that have an castspell animation include:
 - Corsair #369
 - Dark Templar Unit #372
 
-Some of these are not suitable for iscript swapping. Defiler crashes the game when used on other units (needs .Lo* file?), Spider Mines and Nuclear Missile are obviously not good picks, and 
+Some of these are not suitable for iscript swapping. Defiler crashes the game when used on other units (needs .Lo* file?); Spider Mines and Nuclear Missile are obviously not good picks.
 
 Ghost, Kerrigan and Infested Kerrigan have animations that play very late frames (up to frameset 13-15). This usually results in images being perodically removed when walking, which isn't a very nice thing to happen on your spellcaster. Ghost script works for some units though, for example Hydralisk and Scantid (the Desert critter).
 
