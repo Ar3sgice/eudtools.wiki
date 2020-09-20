@@ -1,6 +1,6 @@
 ### Locating CUnit address of your unit
 
-For all of the methods here to created a triggered spell, CUnit editing will be required. To do this we need to locate the CUnit address of the unit casting the spells.
+For most of the methods here to created a triggered spell, CUnit editing will be required. To do this we need to locate the CUnit address of the unit casting the spells.
 
 For preplaced units, we can use Pure EUDs with fixed CUnit address.
 
