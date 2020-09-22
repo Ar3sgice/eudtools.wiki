@@ -27,7 +27,7 @@ We want them to keep their original unit models, while somehow getting an animat
 
 Changing the Iscript Index in images.dat can help with this. It makes the unit (or any other image) use the iscripts (image scripts) for another unit, while keeping their own unit model.
 
-[TO BE ADDED]
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/DataEditor_IscriptID.jpg)
 
 ### Picking Iscripts
 
@@ -71,4 +71,16 @@ Usable iscript IDs:
 
 ### Using the Attack Animation with CUnit/Orders
 
-[TO BE ADDED]
+In Order.dat, the animation for spellcasting can be edited for each spell. Usually setting it to anything other than CastSpell will cause the spell to fail, but if set to GroundAttackInit, AirAttackInit, GroundAttackRpt or AirAttackRpt, the unit will use weapons instead of spells.
+
+Note: Currently I think that value is broken in EUD Editor 3.
+
+After that, There is a spellCooldown value in each unit's CUnit section. It is possible to detect the cooldown and change the weapon of the unit to the spell weapon.
+
+This EUD Editor 3 triggers should show how to do this clearly.
+
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/HydraSkill.png)
+
+The spellCooldown value needs to be nudged carefully. It must set the weapon before the animation uses the weapon, then reset the weapon before the attack finishes.
+
+The downside of this is that the spell cannot be casted to the ground, since units cannot attack ground.
