@@ -81,6 +81,6 @@ This EUD Editor 3 triggers should show how to do this clearly.
 
 ![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/HydraSkill.png)
 
-The spellCooldown value needs to be nudged carefully. It must set the weapon before the animation uses the weapon, then reset the weapon before the attack finishes.
+The spellCooldown value needs to be nudged carefully. It must set the weapon before the animation uses the weapon, then reset the weapon before the unit can use a second one.
 
 The downside of this is that the spell cannot be casted to the ground, since units cannot attack ground.
