@@ -73,9 +73,9 @@ Usable iscript IDs:
 
 In Order.dat, the animation for spellcasting can be edited for each spell. Usually setting it to anything other than CastSpell will cause the spell to fail, but if set to GroundAttackInit, AirAttackInit, GroundAttackRpt or AirAttackRpt, the unit will use weapons instead of spells.
 
-Note: Currently I think that value is broken in EUD Editor 3.
+Note: Currently I think that value is broken in EUD Editor 3's Data Editor.
 
-After that, There is a spellCooldown value in each unit's CUnit section. It is possible to detect the cooldown and change the weapon of the unit to the spell weapon.
+After that, There is a spellCooldown value in each unit's CUnit section. It is possible to detect the cooldown and change the weapon of the unit to one that casts spells.
 
 This EUD Editor 3 triggers should show how to do this clearly.
 
