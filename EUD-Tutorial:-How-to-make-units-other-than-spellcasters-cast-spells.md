@@ -83,4 +83,4 @@ This EUD Editor 3 triggers should show how to do this clearly.
 
 The spellCooldown values in the code need to be nudged carefully. It must set the weapon before the animation uses the weapon, then reset the weapon before the unit can use a second one.
 
-The downside of this is that the spell cannot be casted to the ground, since units cannot attack ground.
+The downside of this is that the spell cannot be casted to the ground, since units cannot attack ground. The Use Weapon Targeting flag can be used to help with this, as shown in the triggers.
