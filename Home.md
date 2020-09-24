@@ -7,6 +7,8 @@ Welcome to the eudtools wiki!
 
 [Trigger Duplicator & Trigger Slicer](https://github.com/Ar3sgice/eudtools/wiki/Trigger-Duplicator-&-Trigger-Slicer)
 
+[Button Maker](https://github.com/Ar3sgice/eudtools/wiki/Button-Maker)
+
 [EUD Editor vs Pure EUD triggers](https://github.com/Ar3sgice/eudtools/wiki/EUD-Editor-vs-Pure-EUD)
 
 ## EUD Tutorials
