@@ -180,3 +180,5 @@ When the unit casts the spell, the energy is consumed and the trigger fires.
 EUD Editor 3 / Dynamic CUnit version:
 
 ![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/TriggerSpell2.png)
+
+Raw Code mode is used for reading Order Coordinates to show it clearly. 0x58 is "Order Coordinate X", and 0x5A is "Order Coordinate Y".
