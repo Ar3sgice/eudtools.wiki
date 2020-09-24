@@ -39,7 +39,7 @@ Terran Marine is the correct behavior. It will work as long as you don't use "Us
 
 It should start at the section where stat_txt.tbl has a lot of unused strings. After every trigger generation it will update the offset to after the newly edited ones.
 
-It uses 27380 by default, which I think is actually the wrong value. Should be 26664 or something like that, which needs more testing for this.
+It uses 27380 by default, which I think is actually the wrong value. Should be 26664 or something like that. Needs more testing.
 
 ### If you edited so many text that it grows over 64 trigger actions
 
