@@ -12,7 +12,7 @@ First, click CPT to generate a bunch of binary countoffs. There is a line in the
 //--- PUT YOUR STRING EDIT TRIGGERS HERE ---//
 ```
 
-Use the second part to generate string editing triggers like this
+Use the second part to generate string editing triggers like this:
 
 ```
 	MemoryAddr(0x006509b0, Add, 332);
