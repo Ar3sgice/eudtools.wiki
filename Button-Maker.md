@@ -54,7 +54,7 @@ You can set buttons for some unused units and use redirects.
 
 Redirect triggers are only 2 lines, which can be inserted anywhere. They're always generated at the end of the triggers, pretty obvious.
 
-Just remember that you need the other edits for this tool to know where the edited buttons are. If you set only redirects, they will be redirected to the "original" buttons, not the edited ones.
+Just remember that you need the other edits for this tool to know where the edited buttons are. If you set only redirects ("buttons" is empty in JSON), they will be redirected to the "original" buttons, not the edited ones.
 
 ### Icon and String
 
