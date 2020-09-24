@@ -147,7 +147,9 @@ Actions:
 
 ### Targeting spells costing energy instead of resources
 
-[TO BE ADDED]
+Creating Buildings have a comeback that it costs resources rather than energy of the unit.
+
+We can make the triggered spell cost energy by simply using a real spell. Change the Animation for the order for that spell to ReturnToIdle so it won't be actually cast.
 
 The triggers are almost the same as above, except we use Spell Cooldown as the condition.
 
@@ -170,3 +172,5 @@ Actions:
 ```
 
 The binary countoff is also needed to obtain location coordinates for EUDLoc.
+
+When the unit casts the spell, the energy is consumed and the trigger fires.
