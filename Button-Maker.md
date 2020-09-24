@@ -48,6 +48,10 @@ Click Cancel to remove the redirection.
 
 You cannot edit the buttons if they are in redirected mode. Buttons will be highlighted in blue in this case.
 
+### Saving and Loading buttons
+
+Save the JSON in a text editor. When you paste JSON in the JSON output area the data will get loaded.
+
 ### Changing unit command buttons dynamically
 
 You can set buttons for some unused units and use redirects.
