@@ -81,6 +81,8 @@ The building graphic can be changed to a cursor, a dot, a beacon or like Start L
 
 Needs to set the order requirement for Build (Protoss) to not limit itself to probes, or it will not work.
 
+Also note that the condition is for Main Order, not Secondary Order. The building process uses both orders, main order for sending unit to the building place, secondary order for making unit of the building.
+
 ```
 Trigger("Player 1"){
 Conditions:
