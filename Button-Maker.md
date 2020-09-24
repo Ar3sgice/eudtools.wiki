@@ -2,7 +2,7 @@
 
 [https://ar3sgice.github.io/eudtools/Include/ButtonMaker.html](https://ar3sgice.github.io/eudtools/Include/ButtonMaker.html)
 
-It is a tool that generates code to edit the command buttons.
+It is a tool that generates triggers to edit the command buttons.
 
 ### How to use Button Maker
 
