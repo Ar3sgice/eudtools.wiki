@@ -58,7 +58,7 @@ Just remember that you need the other edits for this tool to know where the edit
 
 ### Icon and String
 
-These two differently colored words are links that opens a reference page for icons and status strings.
+These two differently colored words are links that open a reference page for icons and status strings.
 
 ### Options in Add Button
 
