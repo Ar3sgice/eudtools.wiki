@@ -67,6 +67,10 @@ Use negative like `[5;-1]` for decremental variables.
 
 `[%=code%]` : another form of custom code. Use when the code includes [] and breaks the first form.
 
+### Secret function
+
+`[=EUD(memory, length, object, value)]` generates an EUD trigger.
+
 ## Trigger Slicer
 
 It slices a long list of trigger actions into blocks of 64, keeping the comment and Preserve Trigger.
