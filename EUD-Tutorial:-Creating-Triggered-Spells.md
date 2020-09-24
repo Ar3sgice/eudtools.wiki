@@ -33,11 +33,37 @@ When a non-building unit tries to create unit, it puts the unit into its Build Q
 
 Note: "Empty" queue is set to unit 228 (None) instead of unit 0 (Marine).
 
-[ADD PIC HERE]
+```
+Trigger("Player 1"){
+Conditions:
+	Masked MemoryAddr(0x00623860, Exactly, 64, 0x0000ffff); // CUnit #1642 Build Queue 1
+
+Actions:
+	Move Location("Current Player", "Protoss Dark Archon", "Anywhere", "CenterLoc"); // Spell trigger to restore HP
+	Create Unit with Properties("Current Player", "Protoss Observer", 1, "CenterLoc", 1);
+	Kill Unit("Current Player", "Protoss Observer");
+	Modify Unit Shield Points("Current Player", "Protoss Dark Archon", 100, All, "Anywhere");
+	Preserve Trigger();
+}
+
+//-----------------------------------------------------------------//
+
+Trigger("Player 1"){
+Conditions:
+	Always();
+
+Actions:
+	MemoryAddr(0x00623860, Set To, 14942436); // CUnit #1642 Build Queue 1 & Build Queue 2
+	MemoryAddr(0x00623864, Set To, 14942436); // CUnit #1642 Build Queue 3 & Build Queue 4
+	Masked MemoryAddr(0x00623868, Set To, 228, 0x0000ffff); // CUnit #1642 Build Queue 5
+	Masked MemoryAddr(0x0062386c, Set To, 131072, 0x00ff0000); // CUnit #1642 Secondary Order
+	Preserve Trigger();
+}
+```
 
 Note that there was another value being set in the "Reset" trigger. This is the unit's Secondary Order.
 
-Setting it back to 2 (Idle) will stop the unit from "trying to create" the unit. Otherwise, it may show a bug for making an empty unit.
+Setting it back to 2 (Idle) will stop the unit from "trying to create" the unit. Otherwise, it may show a bugged sprite for making an empty unit.
 
 For EUD Editor 3 / Dynamic CUnit version:
 
@@ -53,8 +79,94 @@ The building graphic can be changed to a cursor, a dot, a beacon or like Start L
 
 Needs to set the order requirement for Build (Protoss) to not limit itself to probes, or it will not work.
 
-[TO BE ADDED]
+```
+Trigger("Player 1"){
+Conditions:
+	Masked MemoryAddr(0x00623814, Exactly, 7936, 0x0000ff00); // CUnit #1642 Main Order
+
+Actions:
+	Create Unit with Properties("Current Player", "Protoss Arbiter", 1, "EUDLoc", 2); // Spell trigger to kill units at EUDLoc
+	Kill Unit("Current Player", "Protoss Arbiter");
+	Kill Unit At Location("Player 8", "Any unit", All, "EUDLoc");
+	Move Location("Current Player", "Protoss Dark Archon", "Anywhere", "CenterLoc");
+	Move Unit("Current Player", "Protoss Dark Archon", All, "CenterLoc", "CenterLoc"); // Stop the unit from trying to build
+	Set Resources("Current Player", Subtract, 1, ore); // Decrease resources manually as mana cost
+	Preserve Trigger();
+}
+
+//-----------------------------------------------------------------//
+```
+
+To obtain the target location (EUDLoc), we can use a nice Binary Countoff:
+
+```
+Trigger("Player 1"){
+Conditions:
+	Masked MemoryAddr(0x0062381c, At least, 1342177280, 0xff000000); // CUnit #1642 Spell Cooldown
+
+Actions:
+	MemoryAddr(0x0058dd28, Set To, 0); // EUDLoc Left
+	MemoryAddr(0x0058dd2c, Set To, 0); // EUDLoc Top
+	MemoryAddr(0x0058dd30, Set To, 0); // EUDLoc Right
+	MemoryAddr(0x0058dd34, Set To, 0); // EUDLoc Bottom
+	Preserve Trigger();
+}
+
+//-----------------------------------------------------------------//
+
+// ---- DUPLICATE THIS 16 TIMES ---- //
+
+Trigger("Player 1"){
+Conditions:
+	Masked MemoryAddr(0x00623820, At least, [^2147483648;0.5], 0x80000000); // CUnit #1642 Order Coordinates
+	Masked MemoryAddr(0x0062381c, At least, 1342177280, 0xff000000); // CUnit #1642 Spell Cooldown
+
+Actions:
+	MemoryAddr(0x0058dd2c, Add, [^]); // EUDLoc Top
+	MemoryAddr(0x0058dd34, Add, [^]); // EUDLoc Bottom
+	Preserve Trigger();
+}
+
+//-----------------------------------------------------------------//
+
+// ---- DUPLICATE THIS 16 TIMES ---- //
+
+Trigger("Player 1"){
+Conditions:
+	Masked MemoryAddr(0x00623820, At least, [^], 0x80000000); // CUnit #1642 Order Coordinates
+	Masked MemoryAddr(0x0062381c, At least, 1342177280, 0xff000000); // CUnit #1642 Spell Cooldown
+
+Actions:
+	MemoryAddr(0x0058dd28, Add, [^]); // EUDLoc Left
+	MemoryAddr(0x0058dd30, Add, [^]); // EUDLoc Right
+	Preserve Trigger();
+}
+
+//-----------------------------------------------------------------//
+```
 
 ### Targeting spells costing energy instead of resources
 
 [TO BE ADDED]
+
+The triggers are almost the same as above, except we use Spell Cooldown as the condition.
+
+```
+Trigger("Player 1"){
+Conditions:
+	Masked MemoryAddr(0x0062381c, At least, 1342177280, 0xff000000); // CUnit #1642 Spell Cooldown
+
+Actions:
+	Masked MemoryAddr(0x0062381c, Set To, 0, 0xff000000); // CUnit #1642 Spell Cooldown Set back to 0
+	Create Unit with Properties("Current Player", "Terran Wraith", 1, "EUDLoc", 2); // Spell trigger to kill units at EUDLoc
+	Kill Unit("Current Player", "Terran Wraith");
+	Kill Unit At Location("Player 8", "Any unit", All, "EUDLoc");
+	Move Location("Current Player", "Protoss Dark Archon", "Anywhere", "CenterLoc");
+	Move Unit("Current Player", "Protoss Dark Archon", All, "CenterLoc", "CenterLoc"); // Stop the unit from trying to cast the spell
+	Preserve Trigger();
+}
+
+//-----------------------------------------------------------------//
+```
+
+The binary countoff is also needed to obtain location coordinates for EUDLoc.
