@@ -30,7 +30,7 @@ If you leave Player field empty, it will skip the trigger formatting process and
 
 It should be a pointer that points to an empty region to fill the button data.
 
-When you use this tool for two or more times, you should keep memory data distinct so those button data will not cause conflict with each other.
+When you use this tool for two or more times, you should keep memory data distinct for button data to not conflict with each other.
 
 It will tell you what the next offset will be after generating the triggers. You should remember or save the information somewhere.
 
