@@ -21,7 +21,7 @@ If MapIndex > 0: CUnit Index = 1700 - MapIndex
 
 Use EUD Editor 3 for this. First create a global variable, then set the next unit pointer to it before creating the unit.
 
-[ADD PIC HERE]
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/DynamicCUnit.png)
 
 ### Non-targeting spells
 
@@ -65,9 +65,11 @@ Note that there was another value being set in the "Reset" trigger. This is the 
 
 Setting it back to 2 (Idle) will stop the unit from "trying to create" the unit. Otherwise, it may show a bugged sprite for making an empty unit.
 
-For EUD Editor 3 / Dynamic CUnit version:
+EUD Editor 3 / Dynamic CUnit version:
 
-[ADD PIC HERE]
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/TriggerSpell1.png)
+
+"Switch 3" activates the spell using regular triggers.
 
 ### Targeting spells
 
@@ -174,3 +176,7 @@ Actions:
 The binary countoff is also needed to obtain location coordinates for EUDLoc.
 
 When the unit casts the spell, the energy is consumed and the trigger fires.
+
+EUD Editor 3 / Dynamic CUnit version:
+
+![](https://raw.githubusercontent.com/Ar3sgice/eudtools/master/Include/Wiki/TriggerSpell2.png)
