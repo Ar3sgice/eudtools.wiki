@@ -20,7 +20,7 @@ Unfortunately I cannot translate everything, but at least it could make things a
 
 This is for version 0.11.0. It's probably a bad idea to translate when it's unfinished, but when it's finished they should have translated it themselves anyways.
 
-[https://ar3sgice.github.io/eudtools/Include/EUDEditor3_Translation.zip](https://ar3sgice.github.io/eudtools/Include/EUDEditor3_Translation.zip)
+[https://ar3sgice.github.io/eudtools/Include/EUDEditor3_EngTranslation.zip](https://ar3sgice.github.io/eudtools/Include/EUDEditor3_EngTranslation.zip)
 
 ### How to actually use the Trigger Editor
 
