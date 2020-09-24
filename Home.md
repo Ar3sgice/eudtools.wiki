@@ -9,6 +9,8 @@ Welcome to the eudtools wiki!
 
 [Button Maker](https://github.com/Ar3sgice/eudtools/wiki/Button-Maker)
 
+[Stat_txt.tbl Editing](https://github.com/Ar3sgice/eudtools/wiki/Stat_txt.tbl-Editing)
+
 [EUD Editor vs Pure EUD triggers](https://github.com/Ar3sgice/eudtools/wiki/EUD-Editor-vs-Pure-EUD)
 
 ## EUD Tutorials
