@@ -105,7 +105,7 @@ The archon beings can use attacks together with the arbiter main image, doubling
 
 If it casts another stasis field, another pair of archon being and swirl will be added.
 
-## Disable Doodad State
+### Set Doodad State
 
 SetDoodadState trigger is one of the cases Starcraft will try to play iscripts regardless of their existence.
 
