@@ -104,3 +104,70 @@ goto	9826
 The archon beings can use attacks together with the arbiter main image, doubling every attack with an archon beam.
 
 If it casts another stasis field, another pair of archon being and swirl will be added.
+
+## Disable Doodad State
+
+SetDoodadState trigger is one of the cases Starcraft will try to play iscripts regardless of their existence.
+
+Disable Doodad State plays Disable animation. Enable Doodad State plays Enable animation but it only works if it's already disabled.
+
+However, this does not always lead to iscript 0, because the iscript headers are of variable length, and Disable (+0x38) often overflows into the actual script area.
+
+For example, the iscript header for Marine is
+```
+53 43 50 45 // "SCPE"
+0C 00 00 00 // 12 = 14 Animations
+F8 70       // MarineInit
+7F 71       // MarineDeath
+F8 71       // MarineGndAttkInit
+F8 71       // MarineGndAttkInit (Air)
+00 00
+05 72       // MarineGndAttkRpt
+05 72       // MarineGndAttkRpt (Air)
+00 00
+2E 72       // MarineGndAttkToIdle
+2E 72       // MarineGndAttkToIdle (Air)
+00 00
+B6 71       // MarineWalking
+FD 70       // MarineWalkingToIdle
+00 00
+```
+After this is the next header (MarineDeath)
+```
+53 43 50 45 // "SCPE"
+01 00 00 00 // 1 = 2 Animations
+84 71       // MarineDeathInit
+20 79       // long01
+```
+Then the actual script
+```
+09 F0 00 00 00 // imgul 240 0 0
+00 44 00       // playfram 0x44
+06 3F 4B       // waitrand 63 75
+1E 19 24 71    // randcondjmp 25 MarineLocal00
+1E             // randcondjmp 128 MarineLocal01
+80 0E          // "Disable" animation overflows to here
+71
+07 00 71       // goto MarineLocal02
+```
+
+The "Disable" animation overflows into the actual script area, and points to 0x0E80. It decompiles like this:
+```
+EnsnareOverlayInit:
+	tmprmgraphicstart	
+	waitrand       	1 3
+	tmprmgraphicend	
+MarineLocal05:
+	playfram       	0
+	wait           	2
+	playfram       	1
+	wait           	2
+	playfram       	2
+	wait           	2
+MarineDisabled:
+	playfram       	3
+	waitrand       	2 3
+	goto           	MarineLocal05
+```
+
+It jumps into the Ensnare scripts, which is why a marine turns around when it gets disabled.
