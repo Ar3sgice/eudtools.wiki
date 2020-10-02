@@ -20,7 +20,7 @@ Protip: you can press up and down arrows in the input field to comfortably go th
 
 ### But if the animation has no castspell command the unit won't cast the spell! What's the point of doing this!?
 
-Incorrect. It still drains mana and enters spell cooldown, which means if we detect the changes via CUnit we can make it trigger a spell.
+Incorrect. It still drains mana and enters spell cooldown, so if we detect the changes via CUnit we can let it trigger a spell.
 
 Also sometimes there are animation codes that get lucky enough to run into a 0x27 castspell, albeit really rare.
 
