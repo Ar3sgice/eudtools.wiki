@@ -149,6 +149,8 @@ Actions:
 //-----------------------------------------------------------------//
 ```
 
+Duplicate each trigger 16 times separately and put above the trigger mentioned earlier, and it will move EUDLoc (11) to the correct place.
+
 ### Targeting spells costing energy instead of resources
 
 Creating Buildings have a comeback that it costs resources rather than energy of the unit.
