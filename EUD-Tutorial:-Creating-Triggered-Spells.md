@@ -155,11 +155,12 @@ Duplicate each trigger 16 times separately and put above the trigger mentioned e
 
 Creating Buildings have a comeback that it costs resources rather than energy of the unit.
 
-We can make the triggered spell cost energy by simply using a real spell. Change the Animation for the order for that spell to ReturnToIdle so it won't be actually cast.
+We can make the triggered spell cost energy by simply using a real spell.
 
-The triggers are almost the same as above, except we use Spell Cooldown as the condition.
+- Change the Animation for the order for that spell to ReturnToIdle so it won't be actually cast.
+- Change the cooldown for the weapon of the spell to 100 so the trigger can distinguish it from other actual spells.
 
-Note that I changed the spell cooldown (in weapons.dat) to 100 so it will not conflict with other actual spells.
+The triggers are almost the same as above, except we use Spell Cooldown as the condition, and reset it to 0 afterwards.
 
 ```
 Trigger("Player 1"){
