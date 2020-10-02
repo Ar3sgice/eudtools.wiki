@@ -106,7 +106,7 @@ To obtain the target location (EUDLoc), we can use a nice Binary Countoff:
 ```
 Trigger("Player 1"){
 Conditions:
-	Masked MemoryAddr(0x0062381c, At least, 1342177280, 0xff000000); // CUnit #1642 Spell Cooldown
+	Masked MemoryAddr(0x00623814, Exactly, 7936, 0x0000ff00); // CUnit #1642 Main Order
 
 Actions:
 	MemoryAddr(0x0058dd28, Set To, 0); // EUDLoc Left
@@ -123,7 +123,7 @@ Actions:
 Trigger("Player 1"){
 Conditions:
 	Masked MemoryAddr(0x00623820, At least, [^2147483648;0.5], 0x80000000); // CUnit #1642 Order Coordinates
-	Masked MemoryAddr(0x0062381c, At least, 1342177280, 0xff000000); // CUnit #1642 Spell Cooldown
+	Masked MemoryAddr(0x00623814, Exactly, 7936, 0x0000ff00); // CUnit #1642 Main Order
 
 Actions:
 	MemoryAddr(0x0058dd2c, Add, [^]); // EUDLoc Top
@@ -138,7 +138,7 @@ Actions:
 Trigger("Player 1"){
 Conditions:
 	Masked MemoryAddr(0x00623820, At least, [^], 0x80000000); // CUnit #1642 Order Coordinates
-	Masked MemoryAddr(0x0062381c, At least, 1342177280, 0xff000000); // CUnit #1642 Spell Cooldown
+	Masked MemoryAddr(0x00623814, Exactly, 7936, 0x0000ff00); // CUnit #1642 Main Order
 
 Actions:
 	MemoryAddr(0x0058dd28, Add, [^]); // EUDLoc Left
@@ -156,6 +156,8 @@ Creating Buildings have a comeback that it costs resources rather than energy of
 We can make the triggered spell cost energy by simply using a real spell. Change the Animation for the order for that spell to ReturnToIdle so it won't be actually cast.
 
 The triggers are almost the same as above, except we use Spell Cooldown as the condition.
+
+Note that I changed the spell cooldown (in weapons.dat) to 100 so it will not conflict with other actual spells.
 
 ```
 Trigger("Player 1"){
@@ -175,7 +177,7 @@ Actions:
 //-----------------------------------------------------------------//
 ```
 
-The binary countoff is also needed to obtain location coordinates for EUDLoc.
+The binary countoff is also needed to obtain location coordinates for EUDLoc, with the condition "Main Order" changed to Spell Cooldown.
 
 When the unit casts the spell, the energy is consumed and the trigger fires.
 
